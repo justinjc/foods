@@ -12,9 +12,9 @@ recipe:
         - name: butter
           amount: 2 tbsp
         - name: leek
-          amount: 2 large stalks
+          amount: 4 stalks
         - name: garlic
-          amount: 3 cloves
+          amount: 4 cloves
         - name: chicken broth
           amount: 2 cups
         - name: russet potato
